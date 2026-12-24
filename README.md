@@ -64,7 +64,7 @@ L'adresse est détectée seule avec la méthode Git, mais renseignez `siteUrl` d
 
 - `assets/poster.png` et `poster-wide.png` : affiches extraites de captures WhatsApp (720 px). Dès que possible, remplacez-les par les originaux.
 - `public/img/portrait.webp` : portrait détouré depuis l'affiche, visage non modifié. Gardez 640 × 776 px et moins de 80 Ko.
-- PDF (offre, flyer A6, FAQ) et image d'aperçu : à refaire après chaque changement de texte, pour `pre` et pour `live`. Le flyer reçoit un vrai QR code dès que `siteUrl` est rempli.
+- PDF (offre, flyer A6, FAQ) et image d'aperçu : à refaire après chaque changement de texte, pour `pre` et pour `live`. Pour un vrai QR code sur le flyer, mettez `SITE_URL=https://66dlk.github.io/kana-douala5` devant la commande.
 
 ```bash
 npm install --no-save playwright && npx playwright install chromium
