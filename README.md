@@ -42,7 +42,13 @@ Le changement n'est **pas automatique** : modifiez `content/config.json`, ou la 
 
 `demoMode: true` affiche le badge « Maquette de démonstration », bloque l'indexation et inclut `/demo/`. Avec `false`, la démo et les PDF disparaissent, et la construction échoue s'il reste un champ à compléter.
 
-## Mettre en ligne sur Cloudflare Pages
+## Mettre en ligne avec GitHub Pages
+
+Dans le dépôt : Settings → Pages → Source : **GitHub Actions**. Chaque modification envoyée sur `main` republie le site en une à deux minutes (`.github/workflows/pages.yml`). Pour changer un texte depuis un téléphone : ouvrez le fichier dans `content/`, touchez le crayon, puis « Commit changes ». Pour changer de mode, modifiez `CAMPAIGN_MODE` dans `content/config.json`.
+
+Avec un compte GitHub gratuit, le dépôt doit être public.
+
+## Autre choix : Cloudflare Pages
 
 **Avec Git :** Workers & Pages → Create → Pages → connecter le dépôt. Commande : `npm run build`. Dossier : `dist`.
 

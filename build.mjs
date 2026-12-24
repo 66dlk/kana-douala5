@@ -1,6 +1,6 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { root, content, raw, config, MODE, DEMO, h } from './src/lib.mjs';
-import { layout, siteUrl } from './src/layout.mjs';
+import { layout, siteUrl, CSP } from './src/layout.mjs';
 import { pages } from './src/pages.mjs';
 import { demoPage, prints, smsCheck } from './src/demo.mjs';
 const out = path.join(root, 'dist');
@@ -33,7 +33,7 @@ fs.copyFileSync(path.join(out, 'vie-privee/index.html'), path.join(out, '404.htm
 fs.writeFileSync(path.join(out, 'robots.txt'), DEMO ? 'User-agent: *\nDisallow:\n' : `User-agent: *\nAllow: /\n`);
 // CSP: the browser itself refuses any call to Meta, TikTok or WhatsApp. Referrer stays on because OpenStreetMap requires it.
 fs.writeFileSync(path.join(out, '_headers'), `/*
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; form-action 'none'; base-uri 'none'; frame-ancestors 'none'
+  Content-Security-Policy: ${CSP}; frame-ancestors 'none'
   Referrer-Policy: strict-origin-when-cross-origin
   X-Content-Type-Options: nosniff
   Permissions-Policy: camera=(), microphone=(), geolocation=()

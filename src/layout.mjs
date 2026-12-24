@@ -1,4 +1,5 @@
 import { config, MODE, DEMO, h, a } from './lib.mjs';
+export const CSP = "default-src 'none'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org; font-src 'self'; connect-src 'self' https://cloudflareinsights.com; form-action 'none'; base-uri 'none'";
 export const base = (process.env.BASE_PATH || '').replace(/\/$/, '');
 export const siteUrl = (process.env.SITE_URL || config.siteUrl || process.env.CF_PAGES_URL || '').replace(/\/$/, '');
 export const url = (l, slug = '') => `${base}${l === 'en' ? '/en' : ''}/${slug ? slug + '/' : ''}`;
@@ -19,7 +20,7 @@ export function layout(c, l, { slug = '', title, body, js = [], css = [], cls = 
   const quiet = MODE === 'silence';
   const og = quiet ? '' : `<meta name="description" content="${a(s.slogan)}"><meta property="og:type" content="website"><meta property="og:title" content="${a(s.ogTitle)}"><meta property="og:description" content="${a(s.slogan)}"><meta property="og:locale" content="${l === 'fr' ? 'fr_FR' : 'en_GB'}"><meta property="og:url" content="${siteUrl}${url(l, slug)}"><meta property="og:image" content="${siteUrl}${asset('img/og.jpg')}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${a(s.nameText)}, ${a(s.slogan)}"><meta name="twitter:card" content="summary_large_image">`;
   return `<!DOCTYPE html>
-<html lang="${l}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${quiet ? a(s.silence.title) : full}</title>
+<html lang="${l}"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${CSP}"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${quiet ? a(s.silence.title) : full}</title>
 ${DEMO ? '<meta name="robots" content="noindex,nofollow">' : ''}${og}<meta name="theme-color" content="${k.navy}"><link rel="icon" href="${asset('img/logo.webp')}" type="image/webp">
 <link rel="alternate" hreflang="${o}" href="${siteUrl}${url(o, slug)}"><link rel="preload" href="${asset('fonts/display.woff2')}" as="font" type="font/woff2" crossorigin>
 <style>${vars}</style><link rel="stylesheet" href="${asset('css/site.css')}">${css.map(f => `<link rel="stylesheet" href="${asset(f)}">`).join('')}</head>
