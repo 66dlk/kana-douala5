@@ -27,7 +27,7 @@ export function forLang(v, l) {
   return v;
 }
 const files = ['site', 'candidat', 'programme', 'plan', 'pourquoi', 'signale', 'rejoindre'];
-const demo = ['tour', 'whatsapp', 'facebook', 'tiktok', 'coupure', 'pilotage', 'offre'];
+const demo = ['tour', 'whatsapp', 'facebook', 'tiktok', 'coupure', 'pilotage', 'execution'];
 export const raw = { ...Object.fromEntries(files.map(f => [f, read(f + '.json')])), demo: Object.fromEntries(demo.map(f => [f, read(`demo/${f}.json`)])) };
 export const content = l => forLang(forMode(raw), l);
 

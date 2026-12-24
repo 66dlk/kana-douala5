@@ -7,7 +7,7 @@
     {"id": "tiktok", "name": {"fr": "TikTok", "en": "TikTok"}, "title": {"fr": "Huit vidéos prêtes à tourner", "en": "Eight videos ready to make"}, "caption": {"fr": "Glissez vers le haut. Touchez « Voir le script » pour lire le texte.", "en": "Swipe up. Tap \"See the script\" to read the text."}},
     {"id": "coupure", "name": {"fr": "Coupure", "en": "Outage"}, "title": {"fr": "Si les réseaux tombent, la campagne continue", "en": "If the networks go down, the campaign goes on"}, "caption": {"fr": "Actionnez l'interrupteur « Coupure Internet ».", "en": "Flip the \"Internet outage\" switch."}},
     {"id": "pilotage", "name": {"fr": "Pilotage", "en": "War room"}, "title": {"fr": "Chaque matin, vous savez où vous en êtes", "en": "Every morning, you know where you stand"}, "caption": {"fr": "Touchez un quartier pour voir son activité.", "en": "Tap a neighbourhood to see its activity."}},
-    {"id": "offre", "name": {"fr": "L'offre", "en": "The offer"}, "title": {"fr": "Tout cela, en ligne le 23 janvier", "en": "All of this, live on 23 January"}, "caption": {"fr": "Il ne manque que votre accord.", "en": "All that is missing is your go-ahead."}}
+    {"id": "execution", "name": {"fr": "Exécution", "en": "Execution"}, "title": {"fr": "Le programme digital et son exécution", "en": "The digital programme and its execution"}, "caption": {"fr": "Ce que nous mettons en place, et quand.", "en": "What we put in place, and when."}}
   ],
   "welcome": {
     "title": {"fr": "Dr Abel Kana, voici votre campagne digitale, prête pour le 23 janvier.", "en": "Dr Abel Kana, here is your digital campaign, ready for 23 January."},

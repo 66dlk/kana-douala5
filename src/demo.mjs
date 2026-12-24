@@ -61,15 +61,16 @@ const pilotage = (c, l) => {
 <section class="panel"><h2>${h(d.plan.title)} ${ex(c)}</h2><ul class="route">${d.plan.items.map(x => `<li${x.done ? ' class="done"' : ''}><b>${h(x.time)}</b><span>${h(x.text)}</span>${x.done ? icon('check') : ''}</li>`).join('')}</ul></section></div></div>`;
 };
 
-const offre = (c, l) => {
-  const d = c.demo.offre;
+const execution = (c, l) => {
+  const d = c.demo.execution;
   return `<div class="offer"><h2>${h(d.buildTitle)}</h2><ul class="build">${d.build.map(b => `<li><b>${h(b.title)}</b>${h(b.text)}</li>`).join('')}</ul>
 <h2>${h(d.calendarTitle)}</h2><ol class="time">${d.calendar.map(t => `<li><b>${h(t.when)}</b><p>${h(t.text)}</p></li>`).join('')}</ol>
+<h2>${h(d.rhythmTitle)}</h2><ul class="week">${d.rhythm.map(x => `<li><b>${h(x.day)}</b>${h(x.text)}</li>`).join('')}</ul>
 <div class="rule"><h2>${h(d.guaranteeTitle)}</h2><p>${h(d.guarantee)}</p></div>
-<h2>${h(d.nextTitle)}</h2><p>${h(d.next)}</p><p class="row">${wa(c, 'offerWhatsApp', d.ctaText, icon('wa') + h(d.cta), 'btn wa big')}<a class="btn big" href="${asset(`pdf/${MODE}-${l}-offre.pdf`)}">${icon('down')}${h(d.pdf)}</a></p></div>`;
+<h2>${h(d.nextTitle)}</h2><p>${h(d.next)}</p><p class="row">${wa(c, 'offerWhatsApp', d.ctaText, icon('wa') + h(d.cta), 'btn wa big')}<a class="btn big" href="${asset(`pdf/${MODE}-${l}-programme-digital.pdf`)}">${icon('down')}${h(d.pdf)}</a></p></div>`;
 };
 
-const views = [welcome, whatsapp, facebook, tiktok, coupure, pilotage, offre];
+const views = [welcome, whatsapp, facebook, tiktok, coupure, pilotage, execution];
 export function demoPage(c, l) {
   const t = c.demo.tour, ui = c.site.ui;
   return { title: t.title, cls: 'demo', chrome: true, css: ['css/demo.css'], js: ['js/map.js', 'js/demo.js'], body: `<div class="prog" role="progressbar" aria-label="${a(t.title)}" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1"><i id="pbar"></i></div>
@@ -87,8 +88,8 @@ export const prints = {
     return { title: 'Flyer A6', print: true, css: ['css/print.css'], cls: 'a6', body: `${top(c)}<div class="fh"><img src="${asset('img/logo.webp')}" alt=""><p class="commune"><span>${h(s.commune)}</span></p>${badge(c)}</div><div class="fm">${lagoon}<img src="${asset('img/portrait.webp')}" alt=""></div><div class="fn">${v ? `<p class="vb">${h(v.word)}</p>` : ''}<h1>${h(s.name)}</h1><p>${h(s.role)}<br>${h(s.listLead)} <b>${h(s.listHead)}</b></p></div>${wave()}<div class="fs"><p>« ${h(s.slogan)} »</p><div class="qrc">${qr}</div></div>` };
   },
   'demo/faq': (c, l) => { const f = c.demo.coupure.faq; return { title: 'FAQ', print: true, css: ['css/print.css'], cls: 'a4', body: `${top(c)}<header><img src="${asset('img/logo.webp')}" alt=""><h1>${h(f.title)}</h1>${badge(c)}</header>${f.items.map(x => `<h2>${h(x.q)}</h2><p>${h(x.a)}</p>`).join('')}<footer>« ${h(c.site.slogan)} »</footer>` }; },
-  'demo/offre': (c, l) => {
-    const d = c.demo.offre;
-    return { title: d.sheetTitle, print: true, css: ['css/print.css'], cls: 'a4 of', body: `${top(c)}<header><div><h1>${h(d.sheetTitle)}</h1><p>${h(c.site.nameText)} · ${h(c.site.commune)} · ${h(d.agency)}</p></div>${badge(c)}</header><h2>${h(d.buildTitle)}</h2><ul class="build">${d.build.map(b => `<li><b>${h(b.title)}</b> ${h(b.text)}</li>`).join('')}</ul><h2>${h(d.calendarTitle)}</h2><ul class="cal">${d.calendar.map(t => `<li><b>${h(t.when)}</b><br>${h(t.text)}</li>`).join('')}</ul><h2>${h(d.guaranteeTitle)}</h2><p>${h(d.guarantee)}</p><h2>${h(d.nextTitle)}</h2><p>${h(d.next)}</p><footer>${h(d.cta)} : ${config.offerWhatsApp ? '+' + h(config.offerWhatsApp) : h('[[numéro WhatsApp]]')}</footer>` };
+  'demo/programme-digital': (c, l) => {
+    const d = c.demo.execution;
+    return { title: d.sheetTitle, print: true, css: ['css/print.css'], cls: 'a4 of', body: `${top(c)}<header><div><h1>${h(d.sheetTitle)}</h1><p>${h(c.site.nameText)} · ${h(c.site.commune)} · ${h(d.agency)}</p></div>${badge(c)}</header><h2>${h(d.buildTitle)}</h2><ul class="build">${d.build.map(b => `<li><b>${h(b.title)}</b> ${h(b.text)}</li>`).join('')}</ul><h2>${h(d.calendarTitle)}</h2><ul class="cal">${d.calendar.map(t => `<li><b>${h(t.when)}</b><br>${h(t.text)}</li>`).join('')}</ul><h2>${h(d.rhythmTitle)}</h2><ul class="week">${d.rhythm.map(x => `<li><b>${h(x.day)}</b>${h(x.text)}</li>`).join('')}</ul><h2>${h(d.guaranteeTitle)}</h2><p>${h(d.guarantee)}</p><h2>${h(d.nextTitle)}</h2><p>${h(d.next)}</p><footer>${h(d.cta)} : ${config.offerWhatsApp ? '+' + h(config.offerWhatsApp) : h('[[numéro WhatsApp]]')}</footer>` };
   },
 };

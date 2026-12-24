@@ -20,7 +20,7 @@ Tout est dans `content/`. Chaque texte existe en français (`fr`) et en anglais 
 | `config.json` | mode de campagne, dates, numéros WhatsApp, adresse du site, couleurs |
 | `site.json` | nom, slogan, accueil, pidgin, vie privée |
 | `candidat.json`, `programme.json`, `plan.json`, `pourquoi.json`, `signale.json`, `rejoindre.json` | une page chacun |
-| `demo/*.json` | les étapes de la démo : `tour`, `whatsapp`, `facebook`, `tiktok`, `coupure`, `pilotage`, `offre` |
+| `demo/*.json` | les étapes de la démo : `tour`, `whatsapp`, `facebook`, `tiktok`, `coupure`, `pilotage`, `execution` |
 
 **Compléter un champ :** remplacez `[[texte]]`, crochets compris, par la vraie information. Tant que les crochets sont là, le site affiche un champ jaune « à compléter ».
 
@@ -64,7 +64,7 @@ L'adresse est détectée seule avec la méthode Git, mais renseignez `siteUrl` d
 
 - `assets/poster.png` et `poster-wide.png` : affiches extraites de captures WhatsApp (720 px). Dès que possible, remplacez-les par les originaux.
 - `public/img/portrait.webp` : portrait détouré depuis l'affiche, visage non modifié. Gardez 640 × 776 px et moins de 80 Ko.
-- PDF (offre, flyer A6, FAQ) et image d'aperçu : à refaire après chaque changement de texte, pour `pre` et pour `live`.
+- PDF (programme digital, flyer A6, FAQ) et image d'aperçu : à refaire après chaque changement de texte, pour `pre` et pour `live`.
 
 ```bash
 npm install --no-save playwright && npx playwright install chromium

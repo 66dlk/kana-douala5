@@ -5,7 +5,7 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 if (MODE === 'silence') { console.log('Mode silence : aucun document.'); process.exit(); }
 const s = await serve(4399), b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1200, height: 630 } }), U = 'http://localhost:4399';
 fs.mkdirSync(path.join(root, 'public/pdf'), { recursive: true });
-for (const l of ['fr', 'en']) for (const [slug, name, size] of [['flyer', 'flyer-a6', { width: '105mm', height: '148mm' }], ['faq', 'faq', { width: '210mm', height: '297mm' }], ['offre', 'offre', { width: '210mm', height: '297mm' }]]) {
+for (const l of ['fr', 'en']) for (const [slug, name, size] of [['flyer', 'flyer-a6', { width: '105mm', height: '148mm' }], ['faq', 'faq', { width: '210mm', height: '297mm' }], ['programme-digital', 'programme-digital', { width: '210mm', height: '297mm' }]]) {
   await p.goto(`${U}${l === 'en' ? '/en' : ''}/demo/${slug}/`); await p.evaluate(() => document.fonts.ready);
   await p.pdf({ path: path.join(root, `public/pdf/${MODE}-${l}-${name}.pdf`), ...size, printBackground: true });
 }

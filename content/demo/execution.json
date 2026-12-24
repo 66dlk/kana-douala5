@@ -4,12 +4,12 @@
     "en": "The Abel Kana team"
   },
   "sheetTitle": {
-    "fr": "Votre campagne digitale, en ligne le 23 janvier",
-    "en": "Your digital campaign, live on 23 January"
+    "fr": "Votre campagne digitale : programme et exécution",
+    "en": "Your digital campaign: programme and execution"
   },
   "buildTitle": {
-    "fr": "Ce que nous construisons",
-    "en": "What we build"
+    "fr": "Le programme",
+    "en": "The programme"
   },
   "build": [
     {
@@ -64,16 +64,16 @@
     }
   ],
   "guaranteeTitle": {
-    "fr": "Notre règle",
-    "en": "Our rule"
+    "fr": "Notre méthode",
+    "en": "Our method"
   },
   "guarantee": {
     "fr": "Rien n'est publié sans votre accord. Toute vidéo générée par IA est signalée comme telle. Les données des habitants restent à votre équipe.",
     "en": "Nothing is published without your approval. Every AI-generated video is labelled as such. Residents' data stays with your team."
   },
   "calendarTitle": {
-    "fr": "Du feu vert au lancement",
-    "en": "From go-ahead to launch"
+    "fr": "L'exécution, étape par étape",
+    "en": "Execution, step by step"
   },
   "calendar": [
     {
@@ -126,15 +126,91 @@
     "en": "Hello, I have seen the demo. Let's talk."
   },
   "pdf": {
-    "fr": "Télécharger l'offre (PDF, 1 page)",
-    "en": "Download the offer (PDF, 1 page)"
+    "fr": "Télécharger le programme (PDF)",
+    "en": "Download the programme (PDF)"
   },
   "nextTitle": {
-    "fr": "La suite, de vive voix",
-    "en": "The next step, in person"
+    "fr": "Pour en parler",
+    "en": "To talk about it"
   },
   "next": {
-    "fr": "Écrivez-nous sur WhatsApp. Nous fixons un rendez-vous et convenons ensemble des modalités.",
-    "en": "Write to us on WhatsApp. We will set a meeting and agree the details together."
-  }
+    "fr": "Écrivez-nous sur WhatsApp : nous reprenons ce programme avec vous, point par point.",
+    "en": "Write to us on WhatsApp: we will go through this programme with you, point by point."
+  },
+  "rhythmTitle": {
+    "fr": "Le rythme d'une semaine de campagne",
+    "en": "The rhythm of a campaign week"
+  },
+  "rhythm": [
+    {
+      "day": {
+        "fr": "Lundi",
+        "en": "Monday"
+      },
+      "text": {
+        "fr": "La carte d'un engagement",
+        "en": "One commitment card"
+      }
+    },
+    {
+      "day": {
+        "fr": "Mardi",
+        "en": "Tuesday"
+      },
+      "text": {
+        "fr": "Le point Signale ta rue",
+        "en": "The Report your street update"
+      }
+    },
+    {
+      "day": {
+        "fr": "Mercredi",
+        "en": "Wednesday"
+      },
+      "text": {
+        "fr": "Une visite de terrain",
+        "en": "A field visit"
+      }
+    },
+    {
+      "day": {
+        "fr": "Jeudi",
+        "en": "Thursday"
+      },
+      "text": {
+        "fr": "Le direct « Dr Abel Kana répond »",
+        "en": "The live \"Dr Abel Kana answers\""
+      }
+    },
+    {
+      "day": {
+        "fr": "Vendredi",
+        "en": "Friday"
+      },
+      "text": {
+        "fr": "L'information civique",
+        "en": "Civic information"
+      }
+    },
+    {
+      "day": {
+        "fr": "Samedi",
+        "en": "Saturday"
+      },
+      "text": {
+        "fr": "L'équipe de la liste",
+        "en": "The list team"
+      }
+    },
+    {
+      "day": {
+        "fr": "Dimanche",
+        "en": "Sunday"
+      },
+      "text": {
+        "fr": "Bilan et préparation",
+        "en": "Review and preparation"
+      }
+    }
+  ]
 }
