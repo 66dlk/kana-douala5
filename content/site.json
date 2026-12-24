@@ -60,7 +60,8 @@
     "health": [
       {"fr": "Videz l'eau stagnante autour de la maison : c'est là que les moustiques du paludisme se multiplient.", "en": "Empty standing water around your home: that is where malaria mosquitoes breed."},
       {"fr": "Dormez sous une moustiquaire imprégnée, toute l'année.", "en": "Sleep under a treated mosquito net, all year round."},
-      {"fr": "Une fièvre chez un enfant ? Allez au centre de santé sans attendre.", "en": "A child with a fever? Go to the health centre without delay."}
+      {"fr": "Une fièvre chez un enfant ? Allez au centre de santé sans attendre.", "en": "A child with a fever? Go to the health centre without delay."},
+      {"fr": "Enceinte ? Commencez les consultations prénatales dès les premiers mois.", "en": "Pregnant? Start antenatal visits in the first months."}
     ],
     "demoTitle": {"fr": "Une affiche qui répond, un quartier qui parle", "en": "A poster that answers back"},
     "demoText": {"fr": "WhatsApp, Facebook, TikTok, coupure Internet, salle de pilotage : voyez toute la campagne digitale en 5 minutes.", "en": "WhatsApp, Facebook, TikTok, internet outage, war room: see the whole digital campaign in 5 minutes."}

@@ -64,7 +64,7 @@ L'adresse est détectée seule avec la méthode Git, mais renseignez `siteUrl` d
 
 - `assets/poster.png` et `poster-wide.png` : affiches extraites de captures WhatsApp (720 px). Dès que possible, remplacez-les par les originaux.
 - `public/img/portrait.webp` : portrait détouré depuis l'affiche, visage non modifié. Gardez 640 × 776 px et moins de 80 Ko.
-- PDF (offre, flyer A6, FAQ) et image d'aperçu : à refaire après chaque changement de texte, pour `pre` et pour `live`. Pour un vrai QR code sur le flyer, mettez `SITE_URL=https://66dlk.github.io/kana-douala5` devant la commande.
+- PDF (offre, flyer A6, FAQ) et image d'aperçu : à refaire après chaque changement de texte, pour `pre` et pour `live`.
 
 ```bash
 npm install --no-save playwright && npx playwright install chromium
@@ -88,7 +88,7 @@ Contrôle : poids et vitesse de l'accueil, les 7 étapes à 360 et 1280 px en fr
 
 ## À vérifier avant d'envoyer le lien
 
-1. « Je reste votre médecin » (vidéo 4) suppose qu'il est médecin. À confirmer.
+1. Sa profession (gynécologue) et ses informations personnelles : à relire par lui.
 2. La phrase sur la plateforme WhatsApp fermée aux candidats : à relire dans la politique officielle, https://business.whatsapp.com/policy. Vérifiez aussi que l'application WhatsApp Business convient à une campagne.
 3. Les noms des quartiers et le total de 31 : à valider avec la liste officielle.
 4. Les positions des points sur la carte sont approximatives.
@@ -109,14 +109,12 @@ Liste tenue à jour à chaque construction.
 <!-- placeholders -->
 | Où (dans `content/`) | À fournir |
 |---|---|
-| `config.siteUrl` | à remplir |
 | `config.campaignWhatsApp` | à remplir |
-| `config.offerWhatsApp` | à remplir |
 | `site.vision.status` | à valider : vision proposée, au nom du candidat |
 | `site.official` | numéro et liens officiels |
 | `site.privacy.items[6]` | nom et contact du responsable |
 | `candidat.story[1].text` | enfance, famille, études : deux ou trois phrases |
-| `candidat.story[2].text` | profession, lieu d'exercice, ce qu'il y a appris |
+| `candidat.story[2].text` | lieu d'exercice, ce que ce métier lui a appris |
 | `candidat.story[3].text` | quartier, années de vie ou de travail dans la commune |
 | `candidat.figures[1].value` | nombre |
 | `candidat.figures[2].value` | nombre |
@@ -165,7 +163,6 @@ Liste tenue à jour à chaque construction.
 | `demo.facebook.posts[6].text` | adresse et horaires officiels |
 | `demo.facebook.posts[7].text` | X |
 | `demo.facebook.posts[7].text` | nom, métier, quartier |
-| `demo.tiktok.clips[4].script` | profession à confirmer avant tournage |
 | `demo.tiktok.clips[6].script` | mesure 1 |
 | `demo.tiktok.clips[6].script` | mesure 2 |
 | `demo.tiktok.clips[6].script` | mesure 3 |
@@ -180,20 +177,4 @@ Liste tenue à jour à chaque construction.
 | `demo.coupure.faq.items[4].a` | adresse et horaires officiels |
 | `demo.coupure.faq.items[5].a` | numéro |
 | `demo.coupure.faq.items[5].a` | adresse |
-| `demo.offre.agency` | nom de votre équipe ou agence |
-| `demo.offre.packages[1].name` | nom de la formule 1 |
-| `demo.offre.packages[1].content[1]` | contenu 1 |
-| `demo.offre.packages[1].content[2]` | contenu 2 |
-| `demo.offre.packages[1].content[3]` | contenu 3 |
-| `demo.offre.packages[1].price` | prix FCFA |
-| `demo.offre.packages[2].name` | nom de la formule 2 |
-| `demo.offre.packages[2].content[1]` | contenu 1 |
-| `demo.offre.packages[2].content[2]` | contenu 2 |
-| `demo.offre.packages[2].content[3]` | contenu 3 |
-| `demo.offre.packages[2].price` | prix FCFA |
-| `demo.offre.packages[3].name` | nom de la formule 3 |
-| `demo.offre.packages[3].content[1]` | contenu 1 |
-| `demo.offre.packages[3].content[2]` | contenu 2 |
-| `demo.offre.packages[3].content[3]` | contenu 3 |
-| `demo.offre.packages[3].price` | prix FCFA |
 <!-- /placeholders -->

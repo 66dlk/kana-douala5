@@ -21,7 +21,7 @@
   ],
   "flows": {
     "1": [
-      {"type": "text", "fr": "Dr Abel Kana est candidat à Douala Vᵉ, sur la liste conduite par l'honorable Albert Dzongang. [[bio courte, trois phrases]]", "en": "Dr Abel Kana is a candidate in Douala Vᵉ, on the list led by the Honourable Albert Dzongang. [[short bio, three sentences]]"},
+      {"type": "text", "fr": "Dr Abel Kana est gynécologue et candidat à Douala Vᵉ, sur la liste conduite par l'honorable Albert Dzongang. [[bio courte, trois phrases]]", "en": "Dr Abel Kana is a gynaecologist and a candidate in Douala Vᵉ, on the list led by the Honourable Albert Dzongang. [[short bio, three sentences]]"},
       {"type": "voice", "seconds": 24, "fr": "« Bonjour, c'est Abel Kana. Merci de m'écrire. Dites-moi d'abord ce qui ne va pas dans votre rue. Je veux vous entendre avant de vous parler. »", "en": "\"Hello, this is Abel Kana. Thank you for writing. First tell me what is wrong in your street. I want to hear you before I speak to you.\"", "pid": "\"Good day, na Abel Kana di talk. Thank you say you write. First tell me wetin no di waka for your street. I want hear you before I talk.\""}
     ],
     "2": [
