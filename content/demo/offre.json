@@ -1,0 +1,30 @@
+{
+  "agency": "[[nom de votre équipe ou agence]]",
+  "sheetTitle": {"fr": "Votre campagne digitale, en ligne le 23 janvier", "en": "Your digital campaign, live on 23 January"},
+  "buildTitle": {"fr": "Ce que nous construisons", "en": "What we build"},
+  "build": [
+    {"title": {"fr": "Le site-affiche", "en": "The poster site"}, "text": {"fr": "Léger, en français et en anglais, avec Signale ta rue.", "en": "Light, in French and English, with Report your street."}},
+    {"title": {"fr": "WhatsApp organisé", "en": "Organised WhatsApp"}, "text": {"fr": "Accueil, réponses rapides et formation de votre équipe.", "en": "Greeting, quick replies and training for your team."}},
+    {"title": {"fr": "Facebook et TikTok", "en": "Facebook and TikTok"}, "text": {"fr": "Calendrier, visuels, vidéos, modération calme.", "en": "Calendar, visuals, videos, calm moderation."}},
+    {"title": {"fr": "Le plan de secours", "en": "The fallback plan"}, "text": {"fr": "SMS, imprimés, messages vocaux et feuilles de route.", "en": "SMS, print, voice notes and route sheets."}},
+    {"title": {"fr": "La salle de pilotage", "en": "The war room"}, "text": {"fr": "Six chiffres chaque matin, un plan pour la journée.", "en": "Six figures every morning, one plan for the day."}}
+  ],
+  "guaranteeTitle": {"fr": "Notre règle", "en": "Our rule"},
+  "guarantee": {"fr": "Rien n'est publié sans votre accord. Toute vidéo générée par IA est signalée comme telle. Les données des habitants restent à votre équipe.", "en": "Nothing is published without your approval. Every AI-generated video is labelled as such. Residents' data stays with your team."},
+  "calendarTitle": {"fr": "Du feu vert au lancement", "en": "From go-ahead to launch"},
+  "calendar": [
+    {"when": {"fr": "Dès votre accord", "en": "As soon as you agree"}, "text": {"fr": "Une séance photo et vidéo, vos engagements par écrit.", "en": "One photo and video session, your commitments in writing."}},
+    {"when": {"fr": "Avant le 23 janvier", "en": "Before 23 January"}, "text": {"fr": "Contenus validés, équipe formée, essai général.", "en": "Content approved, team trained, full rehearsal."}},
+    {"when": {"fr": "23 janvier au 6 février", "en": "23 January to 6 February"}, "text": {"fr": "Campagne officielle, publication quotidienne.", "en": "Official campaign, daily publishing."}},
+    {"when": {"fr": "7 février", "en": "7 February"}, "text": {"fr": "Silence : le site affiche un message neutre.", "en": "Silence: the site shows a neutral message."}}
+  ],
+  "packagesTitle": {"fr": "Trois formules", "en": "Three packages"},
+  "packages": [
+    {"name": "[[nom de la formule 1]]", "content": ["[[contenu 1]]", "[[contenu 2]]", "[[contenu 3]]"], "price": "[[prix FCFA]]"},
+    {"name": "[[nom de la formule 2]]", "content": ["[[contenu 1]]", "[[contenu 2]]", "[[contenu 3]]"], "price": "[[prix FCFA]]"},
+    {"name": "[[nom de la formule 3]]", "content": ["[[contenu 1]]", "[[contenu 2]]", "[[contenu 3]]"], "price": "[[prix FCFA]]"}
+  ],
+  "cta": {"fr": "Discutons sur WhatsApp", "en": "Let's talk on WhatsApp"},
+  "ctaText": {"fr": "Bonjour, j'ai vu la démo. Discutons.", "en": "Hello, I have seen the demo. Let's talk."},
+  "pdf": {"fr": "Télécharger l'offre (PDF, 1 page)", "en": "Download the offer (PDF, 1 page)"}
+}

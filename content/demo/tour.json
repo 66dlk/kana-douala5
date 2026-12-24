@@ -1,0 +1,17 @@
+{
+  "title": {"fr": "La démo guidée", "en": "The guided demo"},
+  "steps": [
+    {"id": "bienvenue", "name": {"fr": "Bienvenue", "en": "Welcome"}, "caption": {"fr": "Sept étapes, cinq minutes, à votre rythme.", "en": "Seven steps, five minutes, at your own pace."}},
+    {"id": "whatsapp", "name": {"fr": "WhatsApp", "en": "WhatsApp"}, "title": {"fr": "Un habitant écrit BONJOUR", "en": "A resident writes BONJOUR"}, "caption": {"fr": "Touchez les réponses proposées et suivez la conversation.", "en": "Tap the suggested replies and follow the conversation."}},
+    {"id": "facebook", "name": {"fr": "Facebook", "en": "Facebook"}, "title": {"fr": "Votre page, vivante chaque jour", "en": "Your page, alive every day"}, "caption": {"fr": "Faites défiler le fil, puis touchez la rumeur pour voir la réponse.", "en": "Scroll the feed, then tap the rumour to see the reply."}},
+    {"id": "tiktok", "name": {"fr": "TikTok", "en": "TikTok"}, "title": {"fr": "Huit vidéos prêtes à tourner", "en": "Eight videos ready to make"}, "caption": {"fr": "Glissez vers le haut. Touchez « Voir le script » pour lire le texte.", "en": "Swipe up. Tap \"See the script\" to read the text."}},
+    {"id": "coupure", "name": {"fr": "Coupure", "en": "Outage"}, "title": {"fr": "Si les réseaux tombent, la campagne continue", "en": "If the networks go down, the campaign goes on"}, "caption": {"fr": "Actionnez l'interrupteur « Coupure Internet ».", "en": "Flip the \"Internet outage\" switch."}},
+    {"id": "pilotage", "name": {"fr": "Pilotage", "en": "War room"}, "title": {"fr": "Chaque matin, vous savez où vous en êtes", "en": "Every morning, you know where you stand"}, "caption": {"fr": "Touchez un quartier pour voir son activité.", "en": "Tap a neighbourhood to see its activity."}},
+    {"id": "offre", "name": {"fr": "L'offre", "en": "The offer"}, "title": {"fr": "Tout cela, en ligne le 23 janvier", "en": "All of this, live on 23 January"}, "caption": {"fr": "Il ne manque que votre accord.", "en": "All that is missing is your go-ahead."}}
+  ],
+  "welcome": {
+    "title": {"fr": "Dr Abel Kana, voici votre campagne digitale, prête pour le 23 janvier.", "en": "Dr Abel Kana, here is your digital campaign, ready for 23 January."},
+    "text": {"fr": "Vous voulez faire de Douala V la commune la plus dynamique du Cameroun. Voici la campagne à la hauteur de cette ambition. Votre affiche circule déjà sur WhatsApp. Nous l'avons rendue vivante : elle répond, elle écoute, elle rend compte. Rien de ce que vous allez voir n'est publié. Tout attend votre accord, et les passages en jaune sont à compléter par vous.", "en": "You want to make Douala V the most dynamic council area in Cameroon. Here is a campaign to match that ambition. Your poster is already going round on WhatsApp. We have brought it to life: it answers, listens and reports back. Nothing you are about to see is published. Everything awaits your approval, and the parts in yellow are for you to complete."},
+    "start": {"fr": "Commencer", "en": "Start"}
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "title": {"fr": "Connaître Dr Abel Kana", "en": "Meet Dr Abel Kana"},
+  "lead": {"fr": "Candidat sur la liste conduite par l'honorable Albert Dzongang, pour la commune de Douala Vᵉ.", "en": "A candidate on the list led by the Honourable Albert Dzongang, for the Douala Vᵉ council."},
+  "videoTitle": {"fr": "« Bonjour, je suis Abel Kana » (60 s)", "en": "\"Hello, I am Abel Kana\" (60 s)"},
+  "videoNote": {"fr": "Emplacement de la vidéo de présentation, tournée avec vous.", "en": "Slot for the introduction video, filmed with you."},
+  "story": [
+    {"title": {"fr": "D'où il vient", "en": "Where he comes from"}, "text": {"fr": "[[enfance, famille, études : deux ou trois phrases]]", "en": "[[childhood, family, education: two or three sentences]]"}},
+    {"title": {"fr": "Son métier", "en": "His work"}, "text": {"fr": "[[profession, lieu d'exercice, ce qu'il y a appris]]", "en": "[[profession, place of work, what it taught him]]"}},
+    {"title": {"fr": "Son lien avec Douala V", "en": "His link to Douala V"}, "text": {"fr": "[[quartier, années de vie ou de travail dans la commune]]", "en": "[[neighbourhood, years lived or worked in the area]]"}}
+  ],
+  "figuresTitle": {"fr": "En chiffres", "en": "In figures"},
+  "figures": [
+    {"label": {"fr": "ans d'exercice", "en": "years in practice"}, "value": "[[nombre]]"},
+    {"label": {"fr": "ans à Douala V", "en": "years in Douala V"}, "value": "[[nombre]]"},
+    {"label": {"fr": "position sur la liste", "en": "position on the list"}, "value": "[[rang]]"}
+  ]
+}

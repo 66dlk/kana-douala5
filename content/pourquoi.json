@@ -1,0 +1,26 @@
+{
+  "title": {"pre": {"fr": "Pourquoi Dr Abel Kana", "en": "Why Dr Abel Kana"}, "live": {"fr": "Pourquoi voter pour lui", "en": "Why vote for him"}},
+  "lead": {"fr": "Une manière de travailler, simple à vérifier.", "en": "A way of working that is easy to check."},
+  "reasons": [
+    {"title": {"fr": "Il commence par écouter", "en": "He starts by listening"}, "text": {"fr": "Avec Signale ta rue, les problèmes viennent des habitants, et chacun peut suivre la réponse.", "en": "With Report your street, problems come from residents, and everyone can follow the answer."}, "to": "signale"},
+    {"title": {"fr": "Il s'engage par écrit", "en": "He commits in writing"}, "text": {"fr": "Chaque engagement dit quand il sera tenu et comment le vérifier.", "en": "Each commitment says when it will be kept and how to check it."}, "to": "programme"},
+    {"title": {"fr": "Il ne vient pas seul", "en": "He does not come alone"}, "text": {"fr": "Il fait partie d'une équipe, sur la liste conduite par l'honorable Albert Dzongang.", "en": "He is part of a team, on the list led by the Honourable Albert Dzongang."}, "to": ""}
+  ],
+  "teamTitle": {"fr": "L'équipe de la liste", "en": "The list team"},
+  "team": [
+    {"name": "Hon. Albert Dzongang", "role": {"fr": "Tête de liste", "en": "Head of the list"}, "img": "dzongang.webp"},
+    {"name": "Dr Abel Kana", "role": {"fr": "Candidat", "en": "Candidate"}, "img": "visage.webp"},
+    {"name": "[[nom]]", "role": "[[rôle, quartier]]"},
+    {"name": "[[nom]]", "role": "[[rôle, quartier]]"},
+    {"name": "[[nom]]", "role": "[[rôle, quartier]]"},
+    {"name": "[[nom]]", "role": "[[rôle, quartier]]"}
+  ],
+  "voteTitle": {"pre": {"fr": "Votre carte d'électeur", "en": "Your voter card"}, "live": {"fr": "Comment voter le 7 février", "en": "How to vote on 7 February"}},
+  "voteSteps": [
+    {"fr": "Vous êtes déjà inscrit ? Retirez votre carte à l'antenne communale d'ELECAM. [[adresse et horaires officiels]]", "en": "Already registered? Collect your card at the ELECAM council office. [[official address and hours]]"},
+    {"fr": "Repérez votre bureau de vote à l'avance. [[moyen officiel de vérification]]", "en": "Find your polling station in advance. [[official way to check]]"},
+    {"fr": "Le scrutin a lieu le dimanche 7 février 2027. [[heures d'ouverture et pièces à présenter]]", "en": "Polling takes place on Sunday 7 February 2027. [[opening hours and documents required]]"}
+  ],
+  "voteSource": {"fr": "Informations à confirmer auprès d'ELECAM avant publication.", "en": "Information to be confirmed with ELECAM before publication."},
+  "voteAppeal": {"modes": ["live"], "word": {"fr": "VOTEZ", "en": "VOTE"}, "text": {"fr": "Dimanche 7 février 2027, la liste conduite par l'honorable Albert Dzongang", "en": "Sunday 7 February 2027, the list led by the Honourable Albert Dzongang"}}
+}

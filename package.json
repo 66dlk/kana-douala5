@@ -1,0 +1,22 @@
+{
+  "name": "kana-douala5",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node build.mjs && node tools/serve.mjs",
+    "images": "node tools/images.mjs && node build.mjs",
+    "pdf": "node build.mjs && node tools/pdf.mjs && node build.mjs",
+    "check": "node build.mjs && node tools/check.mjs"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

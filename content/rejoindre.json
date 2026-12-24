@@ -1,0 +1,21 @@
+{
+  "title": {"fr": "Rejoindre", "en": "Join us"},
+  "lead": {"fr": "Écrivez BONJOUR sur WhatsApp : l'équipe vous répond.", "en": "Write BONJOUR on WhatsApp: the team will answer."},
+  "waButton": {"fr": "Écrire sur WhatsApp", "en": "Write on WhatsApp"},
+  "waText": "BONJOUR",
+  "socialTitle": {"fr": "Suivre la campagne", "en": "Follow the campaign"},
+  "social": [
+    {"step": 3, "art": "people", "title": {"fr": "La page Facebook", "en": "The Facebook page"}, "text": {"fr": "Aperçu simulé, dans la démo", "en": "Simulated preview, in the demo"}},
+    {"step": 4, "art": "avatar", "title": {"fr": "Le fil TikTok", "en": "The TikTok feed"}, "text": {"fr": "Aperçu simulé, dans la démo", "en": "Simulated preview, in the demo"}}
+  ],
+  "form": {
+    "title": {"fr": "Devenir bénévole", "en": "Become a volunteer"},
+    "note": {"fr": "Formulaire de démonstration : rien n'est envoyé ni enregistré.", "en": "Demonstration form: nothing is sent or stored."},
+    "name": {"fr": "Votre prénom", "en": "Your first name"},
+    "quartier": {"fr": "Votre quartier", "en": "Your neighbourhood"},
+    "role": {"fr": "Ce que vous aimeriez faire", "en": "What you would like to do"},
+    "roles": [{"fr": "Porte-à-porte", "en": "Door to door"}, {"fr": "Photo et vidéo", "en": "Photo and video"}, {"fr": "Répondre sur WhatsApp", "en": "Answering on WhatsApp"}, {"fr": "Vérifier les signalements", "en": "Checking reports"}],
+    "submit": {"fr": "Je participe", "en": "Count me in"},
+    "done": {"fr": "Merci ! Dans la version réelle, un responsable de quartier vous écrirait sous 24 h.", "en": "Thank you! In the real version, a neighbourhood lead would write to you within 24 hours."}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "followers": {"fr": "1 240 abonnés", "en": "1,240 followers"},
+  "category": {"fr": "Personnalité politique, page simulée", "en": "Political figure, simulated page"},
+  "button": {"fr": "WhatsApp", "en": "WhatsApp"},
+  "pinned": {"fr": "Épinglé", "en": "Pinned"},
+  "posts": [
+    {"kind": "pinned", "when": {"fr": "Publication d'accueil", "en": "Welcome post"}, "art": "vision", "text": {"fr": "Faisons de Douala V la commune la plus dynamique du Cameroun. Le talent est là, l'ardeur au travail aussi : bâtissons. [[!vision proposée]] Ici, nous parlons de vos rues, de vos marchés et de votre santé. Écrivez-nous BONJOUR sur WhatsApp : l'équipe répond.", "en": "Let us make Douala V the most dynamic council area in Cameroon. The talent is here, and so is the hard work: let us build. [[!proposed vision]] Here we talk about your streets, your markets and your health. Write BONJOUR on WhatsApp: the team answers."}, "likes": 214, "comments": 38},
+    {"kind": "card", "when": {"fr": "Lundi", "en": "Monday"}, "card": {"fr": "Bien-être au quotidien : [[engagement]]", "en": "Everyday well-being: [[commitment]]"}, "text": {"fr": "Un engagement, une date, une façon de vérifier. Lisez la carte complète sur le site.", "en": "One commitment, one date, one way to check. Read the full card on the site."}, "likes": 96, "comments": 21},
+    {"kind": "report", "when": {"fr": "Mardi", "en": "Tuesday"}, "text": {"fr": "Signale ta rue, le point de la semaine. Merci à ceux qui ont envoyé une photo.", "en": "Report your street, this week's update. Thank you to everyone who sent a photo."}, "stats": [{"n": 32, "label": {"fr": "signalés", "en": "reported"}}, {"n": 21, "label": {"fr": "vérifiés", "en": "verified"}}, {"n": 14, "label": {"fr": "transmis", "en": "passed on"}}, {"n": 3, "label": {"fr": "réglés", "en": "fixed"}}], "likes": 143, "comments": 47},
+    {"kind": "carousel", "when": {"fr": "Mercredi", "en": "Wednesday"}, "text": {"fr": "Ce matin au marché de Bépanda. Ce que les commerçantes nous ont dit, en trois photos.", "en": "This morning at Bépanda market. What the traders told us, in three photos."}, "slides": [{"art": "market", "label": {"fr": "L'arrivée au marché", "en": "Arriving at the market"}}, {"art": "drain", "label": {"fr": "L'eau devant les étals", "en": "Water in front of the stalls"}}, {"art": "people", "label": {"fr": "La discussion", "en": "The conversation"}}], "likes": 188, "comments": 29},
+    {"kind": "live", "when": {"fr": "Jeudi, 19 h", "en": "Thursday, 7 pm"}, "title": {"fr": "Dr Abel Kana répond", "en": "Dr Abel Kana answers"}, "replay": {"fr": "Rediffusion du direct", "en": "Live replay"}, "text": {"fr": "Trente minutes de questions, sans filtre, chaque jeudi soir.", "en": "Thirty minutes of questions, unfiltered, every Thursday evening."}, "questions": [{"fr": "Et les inondations à Bépanda ?", "en": "What about flooding in Bépanda?"}, {"fr": "Que faites-vous pour les jeunes ?", "en": "What about young people?"}, {"fr": "Comment suivre mon signalement ?", "en": "How do I follow my report?"}, {"fr": "Vous venez à Logpom quand ?", "en": "When are you coming to Logpom?"}, {"fr": "Où retirer ma carte d'électeur ?", "en": "Where do I collect my voter card?"}], "likes": 251, "comments": 112},
+    {"kind": "civic", "when": {"fr": "Vendredi", "en": "Friday"}, "art": "card", "text": {"fr": "Votre carte d'électeur vous attend peut-être à l'antenne communale d'ELECAM. [[adresse et horaires officiels]]", "en": "Your voter card may be waiting for you at the ELECAM council office. [[official address and hours]]"}, "likes": 77, "comments": 15},
+    {"kind": "team", "when": {"fr": "Samedi", "en": "Saturday"}, "text": {"fr": "Rencontrez le numéro [[X]] de la liste. [[nom, métier, quartier]]", "en": "Meet number [[X]] on the list. [[name, occupation, neighbourhood]]"}, "likes": 121, "comments": 33}
+  ],
+  "like": {"fr": "J'aime", "en": "Like"},
+  "comments": {"fr": "commentaires", "en": "comments"},
+  "rumour": {
+    "title": {"fr": "Une rumeur arrive en commentaire", "en": "A rumour appears in the comments"},
+    "text": {"fr": "« On m'a dit qu'il faut payer 2 000 F pour signaler sa rue. »", "en": "\"I was told you have to pay 2,000 F to report your street.\""},
+    "button": {"fr": "Voir la réponse préparée", "en": "See the prepared reply"},
+    "reply": {"fr": "Bonjour, et merci de poser la question ici. Non : signaler sa rue est gratuit, et personne de l'équipe ne demande d'argent. Si quelqu'un l'a fait, écrivez-nous en privé avec le lieu et le jour. Bonne journée.", "en": "Hello, and thank you for asking here. No: reporting your street is free, and nobody on the team asks for money. If someone did, write to us privately with the place and day. Have a good day."},
+    "how": {"fr": "Méthode : répondre une fois, avec un fait et un lien, sans attaquer personne. Objectif : moins de 30 minutes.", "en": "Method: reply once, with a fact and a link, attacking nobody. Target: under 30 minutes."}
+  },
+  "insights": {
+    "title": {"fr": "Ce que la page nous apprend", "en": "What the page tells us"},
+    "tiles": [{"n": {"fr": "48 200", "en": "48,200"}, "label": {"fr": "personnes touchées à Douala", "en": "people reached in Douala"}}, {"n": {"fr": "1 310", "en": "1,310"}, "label": {"fr": "partages", "en": "shares"}}, {"n": "642", "label": {"fr": "clics vers WhatsApp", "en": "clicks to WhatsApp"}}],
+    "leastTitle": {"fr": "Quartiers les moins touchés cette semaine", "en": "Least-reached neighbourhoods this week"},
+    "least": [{"name": "Logpom", "n": 410}, {"name": "Bonangang", "n": 560}, {"name": "Ndogbati", "n": 730}],
+    "unit": {"fr": "personnes", "en": "people"},
+    "action": {"fr": "Décision : une publication locale et une descente à Logpom samedi.", "en": "Decision: a local post and a visit to Logpom on Saturday."}
+  }
+}

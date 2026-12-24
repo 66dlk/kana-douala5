@@ -1,0 +1,24 @@
+{
+  "title": {"fr": "Signale ta rue", "en": "Report your street"},
+  "lead": {"fr": "Un caniveau bouché, une route cassée ? Une photo sur WhatsApp suffit. Vous suivez ensuite chaque étape ici.", "en": "A blocked drain, a broken road? One WhatsApp photo is enough. You then follow each step here."},
+  "statuses": [
+    {"id": "signale", "label": {"fr": "Signalé", "en": "Reported"}, "color": "#C40D12", "mark": "!"},
+    {"id": "verifie", "label": {"fr": "Vérifié", "en": "Verified"}, "color": "#8A5A00", "mark": "✓"},
+    {"id": "transmis", "label": {"fr": "Transmis", "en": "Passed on"}, "color": "#0B4F9E", "mark": "→"},
+    {"id": "regle", "label": {"fr": "Réglé", "en": "Fixed"}, "color": "#026A2E", "mark": "★"}
+  ],
+  "all": {"fr": "Tous", "en": "All"},
+  "loadMap": {"fr": "Afficher la carte (environ 300 Ko)", "en": "Show the map (about 300 KB)"},
+  "send": {"fr": "Envoyer un signalement", "en": "Send a report"},
+  "sendText": {"fr": "BONJOUR, je veux signaler un problème dans ma rue.", "en": "HELLO, I want to report a problem in my street."},
+  "note": {"fr": "Points et emplacements approximatifs, donnés en exemple.", "en": "Pins and locations are approximate, given as samples."},
+  "center": [4.0745, 9.7330],
+  "zoom": 13,
+  "reports": [
+    {"id": "r1", "lat": 4.0838, "lng": 9.7302, "quartier": "Sable", "label": "left", "status": "transmis", "text": {"fr": "Caniveau bouché devant l'école", "en": "Blocked drain in front of the school"}},
+    {"id": "r2", "lat": 4.0905, "lng": 9.7395, "quartier": "Bonamoussadi", "label": "top", "status": "regle", "text": {"fr": "Lampadaire éteint au carrefour", "en": "Street light out at the junction"}},
+    {"id": "r3", "lat": 4.0637, "lng": 9.7409, "quartier": "Makepe", "status": "verifie", "text": {"fr": "Nid-de-poule sur la descente", "en": "Pothole on the slope"}},
+    {"id": "r4", "lat": 4.0565, "lng": 9.7230, "quartier": "Bépanda", "status": "signale", "text": {"fr": "Ordures près du marché", "en": "Rubbish near the market"}}
+  ],
+  "newReport": {"id": "r5", "lat": 4.0592, "lng": 9.7292, "quartier": "Bépanda", "status": "signale", "text": {"fr": "Rue inondée après la pluie", "en": "Street flooded after the rain"}}
+}

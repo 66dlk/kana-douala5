@@ -1,0 +1,30 @@
+{
+  "days": {"fr": "jours", "en": "days"},
+  "day": {"fr": "jour", "en": "day"},
+  "underway": {"fr": "c'est commencé", "en": "under way"},
+  "today": {"fr": "aujourd'hui", "en": "today"},
+  "countdowns": [{"date": "campaignStart", "label": {"fr": "avant l'ouverture de la campagne, le 23 janvier", "en": "until the campaign opens, 23 January"}}, {"date": "voteDay", "label": {"fr": "avant le scrutin, le 7 février", "en": "until polling day, 7 February"}}],
+  "counters": [
+    {"n": {"fr": "1 860", "en": "1,860"}, "label": {"fr": "inscrits WhatsApp", "en": "WhatsApp opt-ins"}, "delta": {"fr": "+124 cette semaine", "en": "+124 this week"}},
+    {"n": {"fr": "940", "en": "940"}, "label": {"fr": "abonnés à la Chaîne", "en": "Channel followers"}, "delta": {"fr": "+88 cette semaine", "en": "+88 this week"}},
+    {"n": {"fr": "48 200", "en": "48,200"}, "label": {"fr": "personnes touchées à Douala sur Facebook", "en": "people reached in Douala on Facebook"}, "delta": {"fr": "+9 % cette semaine", "en": "+9% this week"}},
+    {"n": "57", "label": {"fr": "signalements vérifiés", "en": "verified reports"}, "delta": {"fr": "+21 cette semaine", "en": "+21 this week"}},
+    {"n": "73", "label": {"fr": "bénévoles", "en": "volunteers"}, "delta": {"fr": "+12 cette semaine", "en": "+12 this week"}},
+    {"n": "19/31", "label": {"fr": "quartiers couverts", "en": "neighbourhoods covered"}, "delta": {"fr": "+4 cette semaine", "en": "+4 this week"}}
+  ],
+  "map": {
+    "title": {"fr": "Les 31 quartiers, selon l'activité de la semaine", "en": "The 31 neighbourhoods, by this week's activity"},
+    "note": {"fr": "Carte schématique, chiffres groupés par quartier, jamais par personne. Noms et contours à valider avec la liste officielle.", "en": "Schematic map, figures grouped by neighbourhood, never by person. Names and boundaries to be validated against the official list."},
+    "unit": {"fr": "échanges cette semaine", "en": "exchanges this week"},
+    "none": {"fr": "pas encore couvert", "en": "not covered yet"},
+    "table": {"fr": "Voir le tableau", "en": "See the table"},
+    "low": {"fr": "moins actif", "en": "less active"},
+    "high": {"fr": "plus actif", "en": "more active"},
+    "unnamed": {"fr": "Quartier", "en": "Area"},
+    "quartiers": [["Bonangang", 14], ["", 0], ["Logbessou", 22], ["", 0], ["Kotto", 48], ["", 9], ["Bonamoussadi", 96], ["Sable", 71], ["", 18], ["Logpom", 12], ["", 0], ["", 0], ["", 33], ["Makepe", 88], ["", 27], ["Cité des Palmiers", 41], ["", 0], ["", 16], ["", 0], ["Malangue", 24], ["Ndogbong", 37], ["", 0], ["", 11], ["", 0], ["Bépanda Omnisport", 64], ["Bépanda", 82], ["", 0], ["Ndogbati", 19], ["", 0], ["", 0], ["", 0]]
+  },
+  "plan": {
+    "title": {"fr": "Le plan du jour", "en": "Today's plan"},
+    "items": [{"time": "7 h 30", "text": {"fr": "Publier la carte de la semaine", "en": "Post the card of the week"}, "done": true}, {"time": "10 h 00", "text": {"fr": "Visite au Sable avec deux bénévoles", "en": "Visit Sable with two volunteers"}, "done": true}, {"time": "14 h 00", "text": {"fr": "Répondre aux messages de Makepe", "en": "Answer messages from Makepe"}}, {"time": "17 h 00", "text": {"fr": "Valider deux scripts vidéo", "en": "Approve two video scripts"}}, {"time": "19 h 00", "text": {"fr": "Direct Facebook, 30 minutes", "en": "Facebook Live, 30 minutes"}}]
+  }
+}

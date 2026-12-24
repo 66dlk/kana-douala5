@@ -1,0 +1,70 @@
+{
+  "name": {"fr": "Équipe Dr Abel Kana", "en": "Team Dr Abel Kana"},
+  "status": {"fr": "compte professionnel, simulation", "en": "business account, simulation"},
+  "auto": {"fr": "message automatique", "en": "automatic message"},
+  "quick": {"fr": "réponse rapide de l'équipe", "en": "quick reply from the team"},
+  "note": {"fr": "La version réelle fonctionne sur WhatsApp Business, avec votre équipe, car la plateforme automatisée de WhatsApp n'est pas ouverte aux candidats.", "en": "The real version runs on WhatsApp Business, with your team, because WhatsApp's automated platform is not open to candidates."},
+  "greeting": {
+    "fr": "Bonjour et bienvenue ! Vous écrivez à l'équipe du Dr Abel Kana, Douala Vᵉ. Répondez par un chiffre :",
+    "en": "Hello and welcome! You are writing to the team of Dr Abel Kana, Douala Vᵉ. Reply with a number:",
+    "pid": "Welcome! Na Dr Abel Kana e team for Douala V di talk. Send one number:"
+  },
+  "footer": {"fr": "EN : English · PID : Pidgin · STOP : ne plus recevoir de messages", "en": "FR : Français · PID : Pidgin · STOP: no more messages", "pid": "FR : Français · EN : English · STOP : make we no write you again"},
+  "menu": [
+    {"id": "1", "fr": "Qui est Dr Abel Kana", "en": "Who is Dr Abel Kana", "pid": "Who be Dr Abel Kana"},
+    {"id": "2", "fr": "Nos engagements", "en": "Our commitments", "pid": "Wetin we go do"},
+    {"id": "3", "fr": "Le plan des 100 jours", "en": "The 100-day plan", "pid": "Di plan for 100 days"},
+    {"id": "4", "fr": "Ma carte d'électeur", "en": "My voter card", "pid": "My voter card"},
+    {"id": "5", "fr": "Signaler un problème", "en": "Report a problem", "pid": "Show we wahala for your street"},
+    {"id": "6", "fr": "Devenir bénévole", "en": "Volunteer", "pid": "Join di team"},
+    {"id": "7", "fr": "Parler à l'équipe", "en": "Talk to the team", "pid": "Talk with di team"}
+  ],
+  "flows": {
+    "1": [
+      {"type": "text", "fr": "Dr Abel Kana est candidat à Douala Vᵉ, sur la liste conduite par l'honorable Albert Dzongang. [[bio courte, trois phrases]]", "en": "Dr Abel Kana is a candidate in Douala Vᵉ, on the list led by the Honourable Albert Dzongang. [[short bio, three sentences]]"},
+      {"type": "voice", "seconds": 24, "fr": "« Bonjour, c'est Abel Kana. Merci de m'écrire. Dites-moi d'abord ce qui ne va pas dans votre rue. Je veux vous entendre avant de vous parler. »", "en": "\"Hello, this is Abel Kana. Thank you for writing. First tell me what is wrong in your street. I want to hear you before I speak to you.\"", "pid": "\"Good day, na Abel Kana di talk. Thank you say you write. First tell me wetin no di waka for your street. I want hear you before I talk.\""}
+    ],
+    "2": [
+      {"type": "text", "fr": "Quatre piliers de bien-être. Touchez une carte pour lire l'engagement complet :", "en": "Four pillars of well-being. Tap a card to read the full commitment:"},
+      {"type": "cards"}
+    ],
+    "3": [{"type": "text", "fr": "Quatre étapes : écouter, décider, lancer les chantiers, rendre compte. [[lien vers le plan détaillé]]", "en": "Four steps: listen, decide, start the works, report back. [[link to the detailed plan]]"}],
+    "4": [{"type": "text", "fr": "Votre carte se retire à l'antenne communale d'ELECAM. [[adresse et horaires officiels]] Voulez-vous un rappel ? Répondez OUI.", "en": "Your card can be collected at the ELECAM council office. [[official address and hours]] Would you like a reminder? Reply YES."}],
+    "5": [{"type": "text", "fr": "Merci de nous aider. Envoyez une photo et le nom de votre quartier.", "en": "Thank you for helping. Send a photo and the name of your neighbourhood."}],
+    "5b": [{"type": "text", "fr": "Bien reçu : rue inondée, Bépanda. Votre signalement n° 5 est sur la carte. Un bénévole passe vérifier.", "en": "Received: flooded street, Bépanda. Your report no. 5 is on the map. A volunteer will come and check."}],
+    "6": [{"type": "text", "fr": "Bravo ! Quel rôle vous plaît ?", "en": "Great! Which role do you like?"}],
+    "6b": [{"type": "text", "fr": "C'est noté. Le responsable de votre quartier vous écrit pour un premier rendez-vous.", "en": "Noted. Your neighbourhood lead will write to arrange a first meeting."}],
+    "7": [{"type": "text", "fr": "Je suis là. Posez votre question, un membre de l'équipe vous répond en personne.", "en": "I am here. Ask your question, a team member will answer in person."}],
+    "stop": [{"type": "text", "fr": "C'est fait. Vous ne recevrez plus de messages. Écrivez BONJOUR si vous changez d'avis.", "en": "Done. You will not receive any more messages. Write BONJOUR if you change your mind."}]
+  },
+  "actions": {
+    "photo": {"fr": "Envoyer la photo", "en": "Send the photo"},
+    "photoText": {"fr": "Bépanda, derrière le marché", "en": "Bépanda, behind the market"},
+    "menu": {"fr": "Menu", "en": "Menu"},
+    "seeMap": {"fr": "Voir sur la carte", "en": "See it on the map"},
+    "transcript": {"fr": "audio à enregistrer avec vous, texte :", "en": "audio to be recorded with you, text:"}
+  },
+  "team": {
+    "title": {"fr": "Vue équipe", "en": "Team view"},
+    "text": {"fr": "Ce que votre équipe voit au même moment.", "en": "What your team sees at the same moment."},
+    "chatsTitle": {"fr": "Conversations par quartier", "en": "Chats by neighbourhood"},
+    "current": {"fr": "Cette conversation", "en": "This conversation"},
+    "waiting": {"fr": "En attente d'un BONJOUR", "en": "Waiting for a BONJOUR"},
+    "chats": [
+      {"label": "Makepe", "text": {"fr": "Où retirer ma carte ?", "en": "Where do I collect my card?"}, "tag": {"fr": "à répondre", "en": "to answer"}},
+      {"label": "Sable", "text": {"fr": "Photo de caniveau reçue", "en": "Drain photo received"}, "tag": {"fr": "transmis", "en": "passed on"}},
+      {"label": "Bonamoussadi", "text": {"fr": "STOP", "en": "STOP"}, "tag": {"fr": "désinscrit, plus aucun envoi", "en": "opted out, no more messages"}, "stop": true}
+    ],
+    "quickTitle": {"fr": "Réponses rapides", "en": "Quick replies"},
+    "quick": ["/bio", "/engagements", "/carte", "/signaler", "/merci"],
+    "volTitle": {"fr": "Bénévoles", "en": "Volunteers"},
+    "volunteers": [
+      {"name": {"fr": "Bénévole A, Makepe", "en": "Volunteer A, Makepe"}, "role": {"fr": "Porte-à-porte", "en": "Door to door"}},
+      {"name": {"fr": "Bénévole B, Sable", "en": "Volunteer B, Sable"}, "role": {"fr": "Photo et vidéo", "en": "Photo and video"}}
+    ],
+    "newVol": {"fr": "Nouveau, Bépanda", "en": "New, Bépanda"},
+    "optedOut": {"fr": "désinscrit, plus aucun envoi", "en": "opted out, no more messages"},
+    "active": {"fr": "en cours", "en": "in progress"}
+  },
+  "mapTitle": {"fr": "La carte Signale ta rue", "en": "The Report your street map"}
+}

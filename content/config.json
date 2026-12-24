@@ -1,0 +1,19 @@
+{
+  "_aide": "Réglages généraux. CAMPAIGN_MODE : pre | live | silence. demoMode : true tant que le site est une maquette.",
+  "CAMPAIGN_MODE": "pre",
+  "demoMode": true,
+  "siteUrl": "",
+  "campaignWhatsApp": "",
+  "offerWhatsApp": "",
+  "cloudflareAnalyticsToken": "",
+  "campaignStart": "2027-01-23",
+  "campaignEnd": "2027-02-06",
+  "voteDay": "2027-02-07",
+  "colors": {
+    "green": "#026A2E",
+    "greenBright": "#019040",
+    "red": "#C40D12",
+    "yellow": "#FBD100",
+    "navy": "#002853"
+  }
+}

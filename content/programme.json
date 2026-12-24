@@ -1,0 +1,17 @@
+{
+  "title": {"fr": "Le programme", "en": "The programme"},
+  "lead": {"fr": "Une ambition : la commune la plus dynamique du Cameroun. Quatre piliers pour y arriver. Chaque engagement répond aux cinq mêmes questions, pour que chacun puisse vérifier.", "en": "One ambition: the most dynamic council area in Cameroon. Four pillars to get there. Each commitment answers the same five questions, so that anyone can check."},
+  "questions": [
+    {"key": "quoi", "label": {"fr": "Ce que nous ferons", "en": "What we will do"}, "hint": {"fr": "Une action précise, en une phrase.", "en": "One precise action, in one sentence."}},
+    {"key": "pourquoi", "label": {"fr": "Pourquoi", "en": "Why"}, "hint": {"fr": "Le problème vécu par les habitants, avec un chiffre et sa source.", "en": "The problem residents live with, with a figure and its source."}},
+    {"key": "comment", "label": {"fr": "Comment", "en": "How"}, "hint": {"fr": "Les moyens, et ce qui relève de la commune ou de la Communauté urbaine.", "en": "The means, and what falls to the council or to the City Council."}},
+    {"key": "quand", "label": {"fr": "Quand", "en": "When"}, "hint": {"fr": "Une date ou un trimestre.", "en": "A date or a quarter."}},
+    {"key": "verifier", "label": {"fr": "Comment vérifier", "en": "How to check"}, "hint": {"fr": "Ce que l'on pourra voir ou compter dans la rue.", "en": "What people will be able to see or count in the street."}}
+  ],
+  "pillars": [
+    {"id": "sante", "art": "health", "title": {"fr": "Bien-être santé", "en": "Health well-being"}, "topics": {"fr": "Centres de santé, prévention, hygiène", "en": "Health centres, prevention, hygiene"}, "quoi": "[[engagement santé]]", "pourquoi": "[[constat]]", "comment": "[[moyens]]", "quand": "[[échéance]]", "verifier": "[[preuve visible]]"},
+    {"id": "quotidien", "art": "drain", "title": {"fr": "Bien-être au quotidien", "en": "Everyday well-being"}, "topics": {"fr": "Caniveaux, routes, inondations", "en": "Drains, roads, flooding"}, "quoi": "[[engagement cadre de vie]]", "pourquoi": "[[constat]]", "comment": "[[moyens]]", "quand": "[[échéance]]", "verifier": "[[preuve visible]]"},
+    {"id": "economique", "art": "market", "title": {"fr": "Bien-être économique", "en": "Economic well-being"}, "topics": {"fr": "Marchés, emploi des jeunes", "en": "Markets, youth employment"}, "quoi": "[[engagement économie]]", "pourquoi": "[[constat]]", "comment": "[[moyens]]", "quand": "[[échéance]]", "verifier": "[[preuve visible]]"},
+    {"id": "ensemble", "art": "people", "title": {"fr": "Bien-être ensemble", "en": "Shared well-being"}, "topics": {"fr": "Écoute, transparence", "en": "Listening, transparency"}, "quoi": "[[engagement transparence]]", "pourquoi": "[[constat]]", "comment": "[[moyens]]", "quand": "[[échéance]]", "verifier": "[[preuve visible]]"}
+  ]
+}

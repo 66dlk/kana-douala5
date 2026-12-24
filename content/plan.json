@@ -1,0 +1,31 @@
+{
+  "title": {"fr": "Le plan", "en": "The plan"},
+  "lead": {"fr": "Les 100 premiers jours, étape par étape. Puis à vous de jouer avec le budget.", "en": "The first 100 days, step by step. Then you decide the budget."},
+  "timelineTitle": {"fr": "Les 100 premiers jours", "en": "The first 100 days"},
+  "timeline": [
+    {"days": {"fr": "Jours 1 à 15", "en": "Days 1 to 15"}, "title": {"fr": "Écouter et faire l'état des lieux", "en": "Listen and take stock"}, "text": "[[première action]]"},
+    {"days": {"fr": "Jours 16 à 45", "en": "Days 16 to 45"}, "title": {"fr": "Décider et publier le budget", "en": "Decide and publish the budget"}, "text": "[[deuxième action]]"},
+    {"days": {"fr": "Jours 46 à 80", "en": "Days 46 to 80"}, "title": {"fr": "Lancer les premiers chantiers", "en": "Start the first works"}, "text": "[[troisième action]]"},
+    {"days": {"fr": "Jours 81 à 100", "en": "Days 81 to 100"}, "title": {"fr": "Rendre compte aux habitants", "en": "Report back to residents"}, "text": "[[quatrième action]]"}
+  ],
+  "game": {
+    "title": {"fr": "Ma commune, mon budget", "en": "My council, my budget"},
+    "intro": {"fr": "Vous avez 100 millions de FCFA. Choisissez vos chantiers : tout ne rentre pas.", "en": "You have 100 million CFA francs. Choose your projects: not everything fits."},
+    "note": {"fr": "Montants fictifs, pour le jeu. À remplacer par les vrais chiffrages.", "en": "Fictional amounts, for the game. To be replaced with real costings."},
+    "budget": 100,
+    "unit": {"fr": "millions", "en": "million"},
+    "projects": [
+      {"id": "drains", "cost": 45, "art": "drain", "label": {"fr": "Curer et réparer les caniveaux au Sable", "en": "Clear and repair the drains in Sable"}},
+      {"id": "market", "cost": 40, "art": "market", "label": {"fr": "Refaire la toiture du marché de Bépanda", "en": "Rebuild the Bépanda market roof"}},
+      {"id": "health", "cost": 35, "art": "health", "label": {"fr": "Équiper deux centres de santé", "en": "Equip two health centres"}}
+    ],
+    "left": {"fr": "Il vous reste", "en": "You have left"},
+    "over": {"fr": "Dépassement de", "en": "Over budget by"},
+    "reveal": {"fr": "Voir le choix de la liste", "en": "See the list's choice"},
+    "listChoice": ["drains", "health"],
+    "listTitle": {"fr": "Le choix de la liste", "en": "The list's choice"},
+    "listWhy": {"fr": "[[choix réel de la liste et sa raison, en deux phrases]]", "en": "[[the list's real choice and its reason, in two sentences]]"},
+    "same": {"fr": "Vous avez fait le même choix que cet exemple.", "en": "You made the same choice as this example."},
+    "different": {"fr": "Votre choix est différent, et c'est le but : le budget se discute.", "en": "Your choice is different, and that is the point: a budget is up for discussion."}
+  }
+}

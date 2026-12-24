@@ -1,0 +1,23 @@
+{
+  "toggle": {"fr": "Coupure Internet", "en": "Internet outage"},
+  "caption": {"fr": "Facebook, TikTok, Instagram et Telegram ont été bloqués pendant environ cinq jours entre octobre et novembre 2025.", "en": "Facebook, TikTok, Instagram and Telegram were blocked for about five days between October and November 2025."},
+  "online": {"fr": "Tout fonctionne. Actionnez l'interrupteur pour voir le plan de secours.", "en": "Everything works. Flip the switch to see the fallback plan."},
+  "offline": {"fr": "Réseaux sociaux indisponibles. Quatre relais prennent la suite.", "en": "Social media unavailable. Four relays take over."},
+  "channels": [{"name": "Facebook"}, {"name": "TikTok"}],
+  "unavailable": {"fr": "indisponible", "en": "unavailable"},
+  "available": {"fr": "en ligne", "en": "online"},
+  "sms": {"title": {"fr": "SMS aux sympathisants inscrits", "en": "SMS to opted-in supporters"}, "text": {"fr": "Dr Abel Kana, Douala 5: les réseaux sont coupés, l'équipe reste joignable au [[numéro]]. Signalez un problème de rue par SMS. STOP pour ne plus recevoir.", "en": "Dr Abel Kana, Douala 5: social media is down, the team is still here on [[number]]. Report a street problem by SMS. Reply STOP to opt out."}, "count": {"fr": "caractères sur 160", "en": "characters out of 160"}},
+  "print": {"title": {"fr": "À imprimer", "en": "To print"}, "text": {"fr": "Un flyer A6 et une FAQ d'une page, prêts pour la photocopie du quartier.", "en": "An A6 flyer and a one-page FAQ, ready for the neighbourhood copy shop."}, "flyer": {"fr": "Flyer A6 (PDF)", "en": "A6 flyer (PDF)"}, "faq": {"fr": "FAQ (PDF)", "en": "FAQ (PDF)"}},
+  "voice": {"title": {"fr": "Messages vocaux préenregistrés", "en": "Pre-recorded voice notes"}, "text": {"fr": "Enregistrés à l'avance, copiés d'un téléphone à l'autre par Bluetooth ou carte mémoire.", "en": "Recorded in advance, passed from phone to phone by Bluetooth or memory card."}, "notes": [{"title": {"fr": "Ce que dit le programme", "en": "What the programme says"}, "len": "0:45", "lang": "FR"}, {"title": {"fr": "Signaler sans Internet", "en": "Reporting without internet"}, "len": "0:30", "lang": "FR"}, {"title": {"fr": "How for reach we", "en": "How for reach we"}, "len": "0:30", "lang": "Pidgin"}]},
+  "route": {"title": {"fr": "Feuille de route porte-à-porte", "en": "Door-to-door route sheet"}, "stops": [{"time": "8 h 00", "place": "Bépanda", "task": {"fr": "Flyers au marché, équipe de 4", "en": "Flyers at the market, team of 4"}}, {"time": "11 h 00", "place": "Sable", "task": {"fr": "Vérifier deux signalements", "en": "Check two reports"}}, {"time": "15 h 30", "place": "Makepe", "task": {"fr": "Porte-à-porte, 40 foyers", "en": "Door to door, 40 homes"}}, {"time": "18 h 00", "place": "Bonamoussadi", "task": {"fr": "Point d'équipe et retour papier", "en": "Team debrief, paper reports"}}]},
+  "faq": {
+    "title": {"fr": "Dr Abel Kana : vos questions, nos réponses", "en": "Dr Abel Kana: your questions, our answers"},
+    "items": [
+      {"q": {"fr": "Qui est Dr Abel Kana ?", "en": "Who is Dr Abel Kana?"}, "a": {"fr": "Un candidat aux élections municipales de 2027 à Douala Vᵉ, sur la liste conduite par l'honorable Albert Dzongang. [[bio courte]]", "en": "A candidate in the 2027 municipal elections in Douala Vᵉ, on the list led by the Honourable Albert Dzongang. [[short bio]]"}},
+      {"q": {"fr": "Que propose l'équipe ?", "en": "What does the team propose?"}, "a": {"fr": "Quatre piliers de bien-être : santé, quotidien, économie, et décider ensemble. [[un engagement par pilier]]", "en": "Four pillars of well-being: health, everyday life, economy, and deciding together. [[one commitment per pillar]]"}},
+      {"q": {"fr": "Comment signaler un problème dans ma rue ?", "en": "How do I report a problem in my street?"}, "a": {"fr": "Donnez le lieu et le problème à un bénévole, ou envoyez un SMS au [[numéro]]. Le service est gratuit ; seul le prix du SMS s'applique.", "en": "Give the place and the problem to a volunteer, or send an SMS to [[number]]. Reporting is free; only the cost of the SMS applies."}},
+      {"q": {"fr": "Où retirer ma carte d'électeur ?", "en": "Where do I collect my voter card?"}, "a": {"fr": "À l'antenne communale d'ELECAM. [[adresse et horaires officiels]]", "en": "At the ELECAM council office. [[official address and hours]]"}},
+      {"q": {"fr": "Comment joindre l'équipe sans Internet ?", "en": "How do I reach the team without internet?"}, "a": {"fr": "Par appel ou SMS au [[numéro]], ou à la permanence : [[adresse]].", "en": "By call or SMS on [[number]], or at the office: [[address]]."}}
+    ]
+  }
+}

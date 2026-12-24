@@ -1,0 +1,79 @@
+{
+  "name": "Dr Abel KANA",
+  "nameText": "Dr Abel Kana",
+  "party": {"fr": "Mouvement pour la Renaissance du Cameroun", "en": "Cameroon Renaissance Movement"},
+  "commune": {"fr": "Commune de Douala Vᵉ", "en": "Douala Vᵉ Council"},
+  "role": {"fr": "Candidat aux élections municipales 2027", "en": "Candidate, 2027 municipal elections"},
+  "listLead": {"fr": "Liste conduite par l'honorable", "en": "List led by the Honourable"},
+  "listHead": "Albert Dzongang",
+  "slogan": {"fr": "Ensemble construisons notre bien-être dans la commune de Douala Vᵉ", "en": "Together, let us build our well-being in the Douala Vᵉ council area"},
+  "healthLine": {"fr": "Soigner Douala V, ensemble", "en": "Caring for Douala V, together"},
+  "ogTitle": "Dr Abel Kana · Douala Vᵉ",
+  "vision": {
+    "title": {"fr": "Faisons de Douala V la commune la plus dynamique du Cameroun", "en": "Let us make Douala V the most dynamic council area in Cameroon"},
+    "text": {"fr": "Commençons à bâtir ici le Dubaï de notre cher pays. Notre commune et ses habitants ont le talent, et l'ardeur au travail, pour y arriver.", "en": "Let us start building the Dubai of our dear country right here. Our council area and its people have the talent, and the drive to work hard, to do it."},
+    "people": {"fr": "Commerçantes, artisans, étudiants, soignants, entrepreneurs : cette ambition a déjà ses bâtisseurs.", "en": "Traders, craftspeople, students, health workers, entrepreneurs: this ambition already has its builders."},
+    "status": {"fr": "[[!vision proposée, au nom du candidat]]", "en": "[[!proposed vision, in the candidate's name]]"},
+    "link": {"fr": "Voir comment, pilier par pilier", "en": "See how, pillar by pillar"}
+  },
+  "official": {"fr": "Compte officiel de campagne : [[numéro et liens officiels]]", "en": "Official campaign account: [[official number and links]]"},
+  "silence": {
+    "title": {"fr": "Le site est en pause aujourd'hui", "en": "This site is paused today"},
+    "text": {"fr": "Conformément à la période de silence électoral, aucun contenu n'est affiché. Pour toute information sur le scrutin, adressez-vous à ELECAM.", "en": "In line with the electoral silence period, no content is shown. For any information about the poll, please contact ELECAM."}
+  },
+  "pidgin": {
+    "hub": "Welcome! Dis na di page for Dr Abel Kana, candidate for Douala V council. Touch any button for sabi who e be, wetin e team want do, and how you fit show we which street get problem. We want make Douala V be di council wey di move pass all for Cameroon. Di people get talent, dem di work hard. Make we build am together.",
+    "signale": "Gutter don block? Road don spoil? Send photo and di name for your quarter. We go check am, send am go di people wey di repair, and tell you how e di waka.",
+    "voter": "Your voter card na your power. Go take am for ELECAM office for your council. No forget your ID card."
+  },
+  "ui": {
+    "demoBadge": {"fr": "Maquette de démonstration", "en": "Demonstration mock-up"},
+    "sample": {"fr": "exemple", "en": "sample"},
+    "todoNote": {"fr": "Les champs jaunes sont à compléter par le candidat.", "en": "Yellow fields are to be completed by the candidate."},
+    "seeDemo": {"fr": "Voir la démo", "en": "See the demo"},
+    "home": {"fr": "Accueil", "en": "Home"},
+    "back": {"fr": "Retour à l'affiche", "en": "Back to the poster"},
+    "privacy": {"fr": "Vie privée", "en": "Privacy"},
+    "otherLang": {"fr": "English", "en": "Français"},
+    "pidginLabel": {"fr": "Lire en pidgin", "en": "Read in Pidgin"},
+    "nativeReview": {"fr": "Relecture par un locuteur natif à faire", "en": "Native speaker review pending"},
+    "photoSlot": {"fr": "Photo à fournir", "en": "Photo to be supplied"},
+    "close": {"fr": "Fermer", "en": "Close"},
+    "next": {"fr": "Suivant", "en": "Next"},
+    "prev": {"fr": "Retour", "en": "Back"},
+    "waMissingTitle": {"fr": "Numéro WhatsApp à compléter", "en": "WhatsApp number to be added"},
+    "waMissing": {"fr": "Dans la version réelle, ce bouton ouvre WhatsApp avec ce message déjà écrit :", "en": "In the real version, this button opens WhatsApp with this message already written:"},
+    "skip": {"fr": "Aller au contenu", "en": "Skip to content"},
+    "offlineMap": {"fr": "Le fond de carte n'a pas pu se charger. Les points restent visibles.", "en": "The background map could not load. The pins are still shown."}
+  },
+  "hub": {
+    "title": {"fr": "Que voulez-vous savoir ?", "en": "What would you like to know?"},
+    "buttons": [
+      {"to": "candidat", "icon": "person", "label": {"fr": "Connaître Dr Abel Kana", "en": "Meet Dr Abel Kana"}, "sub": {"fr": "Son parcours, en 60 secondes", "en": "His story, in 60 seconds"}},
+      {"to": "programme", "icon": "list", "label": {"fr": "Le programme", "en": "The programme"}, "sub": {"fr": "Quatre piliers de bien-être", "en": "Four pillars of well-being"}},
+      {"to": "plan", "icon": "calendar", "label": {"fr": "Le plan", "en": "The plan"}, "sub": {"fr": "100 jours, et votre budget à vous", "en": "100 days, and a budget you decide"}},
+      {"to": "pourquoi", "icon": "check", "label": {"pre": {"fr": "Pourquoi Dr Abel Kana", "en": "Why Dr Abel Kana"}, "live": {"fr": "Pourquoi voter pour lui", "en": "Why vote for him"}}, "sub": {"fr": "Trois raisons, une équipe", "en": "Three reasons, one team"}},
+      {"to": "signale", "icon": "pin", "label": {"fr": "Signale ta rue", "en": "Report your street"}, "sub": {"fr": "Caniveau, route, lumière", "en": "Drains, roads, lighting"}},
+      {"to": "rejoindre", "icon": "hand", "label": {"fr": "Rejoindre", "en": "Join us"}, "sub": {"fr": "WhatsApp et bénévolat", "en": "WhatsApp and volunteering"}}
+    ],
+    "healthTitle": {"fr": "Soigner Douala V, ensemble", "en": "Caring for Douala V, together"},
+    "health": [
+      {"fr": "Videz l'eau stagnante autour de la maison : c'est là que les moustiques du paludisme se multiplient.", "en": "Empty standing water around your home: that is where malaria mosquitoes breed."},
+      {"fr": "Dormez sous une moustiquaire imprégnée, toute l'année.", "en": "Sleep under a treated mosquito net, all year round."},
+      {"fr": "Une fièvre chez un enfant ? Allez au centre de santé sans attendre.", "en": "A child with a fever? Go to the health centre without delay."}
+    ],
+    "demoTitle": {"fr": "Une affiche qui répond, un quartier qui parle", "en": "A poster that answers back"},
+    "demoText": {"fr": "WhatsApp, Facebook, TikTok, coupure Internet, salle de pilotage : voyez toute la campagne digitale en 5 minutes.", "en": "WhatsApp, Facebook, TikTok, internet outage, war room: see the whole digital campaign in 5 minutes."}
+  },
+  "privacy": {
+    "title": {"fr": "Vie privée", "en": "Privacy"},
+    "items": [
+      {"fr": "Ce site ne dépose aucun cookie et n'utilise aucun traceur publicitaire.", "en": "This site sets no cookies and uses no advertising trackers."},
+      {"fr": "Les formulaires de cette maquette sont des démonstrations : rien n'est envoyé, rien n'est enregistré.", "en": "The forms in this mock-up are demonstrations: nothing is sent, nothing is stored."},
+      {"fr": "Si une mesure d'audience est activée, c'est Cloudflare Web Analytics, sans cookie et sans suivi individuel.", "en": "If audience measurement is switched on, it is Cloudflare Web Analytics, without cookies or individual tracking."},
+      {"fr": "Le fond de carte vient d'OpenStreetMap. Quand la carte s'affiche, votre adresse IP est transmise à ses serveurs, comme pour toute image en ligne.", "en": "The background map comes from OpenStreetMap. When the map is shown, your IP address reaches its servers, as with any online image."},
+      {"fr": "Aucun compte WhatsApp, Facebook ou TikTok réel n'est connecté à ce site.", "en": "No real WhatsApp, Facebook or TikTok account is connected to this site."},
+      {"fr": "Responsable du site : [[nom et contact du responsable]]", "en": "Site owner: [[name and contact of the person responsible]]"}
+    ]
+  }
+}
