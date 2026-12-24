@@ -117,84 +117,6 @@
       }
     }
   ],
-  "packagesTitle": {
-    "fr": "Trois formules",
-    "en": "Three packages"
-  },
-  "packages": [
-    {
-      "name": {
-        "fr": "Présence",
-        "en": "Presence"
-      },
-      "content": [
-        {
-          "fr": "Le site-affiche",
-          "en": "The poster site"
-        },
-        {
-          "fr": "WhatsApp organisé, équipe formée",
-          "en": "Organised WhatsApp, trained team"
-        },
-        {
-          "fr": "La page Facebook, trois publications par semaine",
-          "en": "The Facebook page, three posts a week"
-        }
-      ],
-      "price": {
-        "fr": "Prix à définir ensemble",
-        "en": "Price to be agreed together"
-      }
-    },
-    {
-      "name": {
-        "fr": "Campagne",
-        "en": "Campaign"
-      },
-      "content": [
-        {
-          "fr": "Toute la formule Présence",
-          "en": "Everything in Presence"
-        },
-        {
-          "fr": "Les huit vidéos TikTok",
-          "en": "The eight TikTok videos"
-        },
-        {
-          "fr": "Une publication par jour, commentaires modérés",
-          "en": "One post a day, moderated comments"
-        }
-      ],
-      "price": {
-        "fr": "Prix à définir ensemble",
-        "en": "Price to be agreed together"
-      }
-    },
-    {
-      "name": {
-        "fr": "Campagne complète",
-        "en": "Full campaign"
-      },
-      "content": [
-        {
-          "fr": "Toute la formule Campagne",
-          "en": "Everything in Campaign"
-        },
-        {
-          "fr": "Le plan de secours : SMS et imprimés",
-          "en": "The fallback plan: SMS and print"
-        },
-        {
-          "fr": "La salle de pilotage, un point chaque matin",
-          "en": "The war room, a briefing every morning"
-        }
-      ],
-      "price": {
-        "fr": "Prix à définir ensemble",
-        "en": "Price to be agreed together"
-      }
-    }
-  ],
   "cta": {
     "fr": "Discutons sur WhatsApp",
     "en": "Let's talk on WhatsApp"
@@ -206,5 +128,13 @@
   "pdf": {
     "fr": "Télécharger l'offre (PDF, 1 page)",
     "en": "Download the offer (PDF, 1 page)"
+  },
+  "nextTitle": {
+    "fr": "La suite, de vive voix",
+    "en": "The next step, in person"
+  },
+  "next": {
+    "fr": "Écrivez-nous sur WhatsApp. Nous fixons un rendez-vous et convenons ensemble des modalités.",
+    "en": "Write to us on WhatsApp. We will set a meeting and agree the details together."
   }
 }
